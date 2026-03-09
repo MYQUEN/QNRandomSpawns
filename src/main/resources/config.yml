@@ -1,0 +1,11 @@
+distancesCanBeGenerated: 100 #你去到生成附近范围生成
+
+spawns: false
+
+introducedY: 1.0 # 介绍全局高度
+
+mods:
+  生成组名: #声明组明
+    - "mob1"
+    - "mob2"
+    - "mob3"

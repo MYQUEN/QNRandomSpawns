@@ -1,0 +1,11 @@
+预设排版:
+  introducedY: 1.0 #介绍高度
+  text:
+    - "&c怪物名字: %RandomSpawns_<id>_name%"
+    - "刷怪点名字: %RandomSpawns_<id>_id%"
+    - "刷新倒计时: %RandomSpawns_<id>_cooldown% / %RandomSpawns_<id>_cooldownMax%"
+    - "重生倒计时: %RandomSpawns_<id>_warmup% / %RandomSpawns_<id>_warmupMax%"
+  spawn:
+    #- "MythicMobs-生成名字0"
+    - "RandomSpawns-生成名字0"
+

@@ -1,0 +1,17 @@
+name: QNRandomSpawns
+version: 1.0.0
+main: org.quen.randomspawns.RandomSpawns
+load: POSTWORLD
+authors: [MYQUEN]
+depend:
+  - DecentHolograms
+  - MythicMobs
+  - PlaceholderAPI
+commands:
+  RandomSpawns:
+    aliases:
+      - qnrss
+    permission: RandomSpawns.Permission
+    permission-message: 你没有权限
+    usage: §c指令错误
+

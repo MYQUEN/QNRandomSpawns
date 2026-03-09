@@ -1,0 +1,30 @@
+xxx:
+  world: "world"
+  mobs: "测试" #怪物 id
+  x: 10 #获取生成坐标x
+  y: 10 #获取生成坐标y
+  z: 10 #获取生成坐标z
+  yy: 2 #生成坐标x加高
+  week: # 每周可进入1-7/5就是星期五可以进，{默认是-1,每天刷新}
+    2: "00:00:00"
+    5: "00:00:00"
+  amount: 1
+  commands: #系统指令
+    20:
+      - "say <mob_name>&c还有20s就要刷新了"
+    10:
+      - "say <mob_name>&c还有10s就要刷新了"
+
+#指令是系统发出只能获取全局变量
+#  %server_name%           // 服务器名称
+#  %server_online%         // 在线人数
+#  %server_max_players%    // 最大玩家数
+#  %server_unique_joins%   // 独立加入数
+#  %server_version%        // 服务器版本
+#  %server_tps%            // TPS
+#  %server_ram_used%       // 已用内存
+#  %server_ram_total%      // 总内存
+#  %server_ram_free%       // 空闲内存
+#  %server_time%           // 服务器时间
+#  %server_uptime%         // 服务器运行时间
+#  %xxxx%         // 等。。。
