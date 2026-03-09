@@ -1,4 +1,4 @@
-package org.quen.randomspawns.api;
+package org.quen.qnrandomspawns.api;
 
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;

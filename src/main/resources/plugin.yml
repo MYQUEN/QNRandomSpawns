@@ -1,6 +1,6 @@
 name: QNRandomSpawns
 version: 1.0.0
-main: org.quen.randomspawns.RandomSpawns
+main: org.quen.qnrandomspawns.QNRandomSpawns
 load: POSTWORLD
 authors: [MYQUEN]
 depend:

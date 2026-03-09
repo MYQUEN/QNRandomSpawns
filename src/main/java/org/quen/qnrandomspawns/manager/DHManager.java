@@ -1,4 +1,4 @@
-package org.quen.randomspawns.manager;
+package org.quen.qnrandomspawns.manager;
 
 import eu.decentsoftware.holograms.api.DHAPI;
 import eu.decentsoftware.holograms.api.holograms.Hologram;
@@ -8,8 +8,8 @@ import io.lumine.xikage.mythicmobs.adapters.bukkit.BukkitAdapter;
 import io.lumine.xikage.mythicmobs.spawning.spawners.MythicSpawner;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.YamlConfiguration;
-import org.quen.randomspawns.Config;
-import org.quen.randomspawns.object.MobObject;
+import org.quen.qnrandomspawns.Config;
+import org.quen.qnrandomspawns.object.MobObject;
 
 import java.util.List;
 

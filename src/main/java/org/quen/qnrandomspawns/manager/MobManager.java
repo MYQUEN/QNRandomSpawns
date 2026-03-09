@@ -1,12 +1,12 @@
-package org.quen.randomspawns.manager;
+package org.quen.qnrandomspawns.manager;
 
 import io.lumine.xikage.mythicmobs.adapters.AbstractLocation;
 import io.lumine.xikage.mythicmobs.adapters.bukkit.BukkitAdapter;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.YamlConfiguration;
-import org.quen.randomspawns.Config;
-import org.quen.randomspawns.RandomSpawns;
-import org.quen.randomspawns.object.MobObject;
+import org.quen.qnrandomspawns.Config;
+import org.quen.qnrandomspawns.QNRandomSpawns;
+import org.quen.qnrandomspawns.object.MobObject;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -23,7 +23,7 @@ public class MobManager {
                     mobObjects.add(new MobObject(
                             key,
                             section.getString("mobs"),
-                            new AbstractLocation(BukkitAdapter.adapt(RandomSpawns.main.getServer().getWorld(section.getString("world"))), section.getDouble("x"), section.getDouble("y") + section.getDouble("yy"), section.getDouble("z")),
+                            new AbstractLocation(BukkitAdapter.adapt(QNRandomSpawns.main.getServer().getWorld(section.getString("world"))), section.getDouble("x"), section.getDouble("y") + section.getDouble("yy"), section.getDouble("z")),
                             section.getInt("range"),
                             section.getInt("pullBackRange"),
                             section.getInt("amount"),

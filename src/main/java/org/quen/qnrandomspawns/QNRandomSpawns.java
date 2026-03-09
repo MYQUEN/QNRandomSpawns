@@ -1,4 +1,4 @@
-package org.quen.randomspawns;
+package org.quen.qnrandomspawns;
 
 import io.lumine.xikage.mythicmobs.MythicMobs;
 import io.lumine.xikage.mythicmobs.adapters.AbstractEntity;
@@ -13,22 +13,21 @@ import org.bukkit.Bukkit;
 import org.bukkit.GameMode;
 import org.bukkit.Location;
 import org.bukkit.World;
-import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
-import org.quen.randomspawns.api.CirculateApi;
-import org.quen.randomspawns.manager.MobManager;
-import org.quen.randomspawns.manager.TimingMobManager;
-import org.quen.randomspawns.object.MobObject;
-import org.quen.randomspawns.object.TimingMobObject;
-import org.quen.randomspawns.papi.RandomSpawnsPapi;
-import org.quen.randomspawns.util.TimeUtils;
+import org.quen.qnrandomspawns.api.CirculateApi;
+import org.quen.qnrandomspawns.manager.MobManager;
+import org.quen.qnrandomspawns.manager.TimingMobManager;
+import org.quen.qnrandomspawns.object.MobObject;
+import org.quen.qnrandomspawns.object.TimingMobObject;
+import org.quen.qnrandomspawns.papi.RandomSpawnsPapi;
+import org.quen.qnrandomspawns.util.TimeUtils;
 
 import java.util.*;
 
-public final class RandomSpawns extends JavaPlugin {
-    public static RandomSpawns main;
+public final class QNRandomSpawns extends JavaPlugin {
+    public static QNRandomSpawns main;
     private final Random random = new Random();
     private double spawnDistance;
 

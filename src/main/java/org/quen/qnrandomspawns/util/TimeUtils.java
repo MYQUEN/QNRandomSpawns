@@ -1,4 +1,4 @@
-package org.quen.randomspawns.util;
+package org.quen.qnrandomspawns.util;
 
 import java.text.SimpleDateFormat;
 import java.time.Duration;

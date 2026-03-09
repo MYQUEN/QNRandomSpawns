@@ -1,4 +1,4 @@
-package org.quen.randomspawns.object;
+package org.quen.qnrandomspawns.object;
 
 import io.lumine.xikage.mythicmobs.adapters.AbstractLocation;
 

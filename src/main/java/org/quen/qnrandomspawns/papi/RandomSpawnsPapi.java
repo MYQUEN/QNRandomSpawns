@@ -1,4 +1,4 @@
-package org.quen.randomspawns.papi;
+package org.quen.qnrandomspawns.papi;
 
 import io.lumine.xikage.mythicmobs.MythicMobs;
 import io.lumine.xikage.mythicmobs.spawning.spawners.MythicSpawner;
@@ -7,9 +7,9 @@ import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 import org.bukkit.OfflinePlayer;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.YamlConfiguration;
-import org.quen.randomspawns.Config;
-import org.quen.randomspawns.manager.MobManager;
-import org.quen.randomspawns.object.MobObject;
+import org.quen.qnrandomspawns.Config;
+import org.quen.qnrandomspawns.manager.MobManager;
+import org.quen.qnrandomspawns.object.MobObject;
 
 import java.util.Collection;
 import java.util.List;

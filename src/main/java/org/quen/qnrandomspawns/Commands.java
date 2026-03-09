@@ -1,4 +1,4 @@
-package org.quen.randomspawns;
+package org.quen.qnrandomspawns;
 
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;

@@ -1,12 +1,12 @@
-package org.quen.randomspawns.manager;
+package org.quen.qnrandomspawns.manager;
 
 import io.lumine.xikage.mythicmobs.adapters.AbstractLocation;
 import io.lumine.xikage.mythicmobs.adapters.bukkit.BukkitAdapter;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.YamlConfiguration;
-import org.quen.randomspawns.Config;
-import org.quen.randomspawns.RandomSpawns;
-import org.quen.randomspawns.object.TimingMobObject;
+import org.quen.qnrandomspawns.Config;
+import org.quen.qnrandomspawns.QNRandomSpawns;
+import org.quen.qnrandomspawns.object.TimingMobObject;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -35,7 +35,7 @@ public class TimingMobManager {
                     mobObjects.add(new TimingMobObject(
                             key,
                             section.getString("mobs"),
-                            new AbstractLocation(BukkitAdapter.adapt(RandomSpawns.main.getServer().getWorld(section.getString("world"))), section.getDouble("x"), section.getDouble("y") + section.getDouble("yy"), section.getDouble("z")),
+                            new AbstractLocation(BukkitAdapter.adapt(QNRandomSpawns.main.getServer().getWorld(section.getString("world"))), section.getDouble("x"), section.getDouble("y") + section.getDouble("yy"), section.getDouble("z")),
                             week,
                             section.getInt("amount"),
                             commands
