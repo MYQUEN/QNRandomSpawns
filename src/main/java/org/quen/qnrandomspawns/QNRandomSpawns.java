@@ -19,6 +19,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 import org.quen.qnrandomspawns.api.CirculateApi;
 import org.quen.qnrandomspawns.manager.MobManager;
 import org.quen.qnrandomspawns.manager.TimingMobManager;
+import org.quen.qnrandomspawns.network.Client;
 import org.quen.qnrandomspawns.object.MobObject;
 import org.quen.qnrandomspawns.object.TimingMobObject;
 import org.quen.qnrandomspawns.papi.RandomSpawnsPapi;
@@ -35,6 +36,15 @@ public final class QNRandomSpawns extends JavaPlugin {
     public void onEnable() {
         main = this;
         Config.reload();
+        if (!Client.authorization(main, "localhost", 2000, Config.config.getString("user"), Config.config.getString("authorization"))) {
+            getLogger().severe("===================================");
+            getLogger().severe(main.getName() + "插件授权失败！");
+            getLogger().severe("===================================");
+            main.getServer().getPluginManager().disablePlugin(this);
+            return;
+        } else {
+            getLogger().info("§a§l" + main.getName() + "插件授权成功");
+        }
         main.getCommand("RandomSpawns").setExecutor(new Commands());
         main.loadPapi();
         spawnDistance = Config.config.getDouble("distancesCanBeGenerated", 50.0);
