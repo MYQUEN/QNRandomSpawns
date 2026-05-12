@@ -1,5 +1,3 @@
-user: "" #账号
-authorization: "" #授权码
 
 distancesCanBeGenerated: 100 #你去到生成附近范围生成
 
